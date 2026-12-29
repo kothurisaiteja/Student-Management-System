@@ -22,7 +22,7 @@ import {
 
 import "./App.css";
 
-const API = (import.meta.env.VITE_API_URL || "http://127.0.0.1:8000" || "https://student-management-system-fgcx.onrender.com/").replace(/\/$/, "");
+const API = (import.meta.env.VITE_API_URL || "https://student-management-system-fgcx.onrender.com/").replace(/\/$/, "");
 
 function App() {
   const [students, setStudents] = useState([]);
